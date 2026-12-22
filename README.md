@@ -22,6 +22,7 @@ Needs Docker Desktop and [uv](https://docs.astral.sh/uv/).
 |---|---|---|
 | 632 test products | [HSCodeComp](https://huggingface.co/datasets/ATH-MaaS/HSCodeComp) | Apache-2.0 |
 | US customs rulings, 2012 to 2026 | [cbp-rulings-past-2012](https://huggingface.co/datasets/fklc/cbp-rulings-past-2012) | MIT |
+| US tariff, 2026 Revision 24 | [USITC](https://hts.usitc.gov/) | US government publication |
 
 The ruling descriptions were extracted by AI models and may contain errors. The data does
 not show which rulings were later revoked.
