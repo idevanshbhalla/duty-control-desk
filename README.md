@@ -15,6 +15,8 @@ Needs Docker Desktop and [uv](https://docs.astral.sh/uv/).
 3. `uv run python -m dutydesk.hscodecomp`
 4. `uv run python -m dutydesk.rulings`
 5. `uv run pytest`
+6. `uv run python -m dutydesk.tariff`
+7. `uv run python -m dutydesk.splits`
 
 ## Data
 
