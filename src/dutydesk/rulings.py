@@ -75,7 +75,7 @@ def clean(rows: list[dict]) -> tuple[list[tuple], Counter]:
             continue
 
         r = g[0]
-        rejected["repeat of the same product"] += len(g) -1
+        rejected["repeat of the same product"] += len(g) - 1
         products.append(
             (
                 r["ruling_number"],
@@ -84,10 +84,10 @@ def clean(rows: list[dict]) -> tuple[list[tuple], Counter]:
                 clean_text(r["product_description"]),
                 r["hs_code"].replace(".", ""),
                 r["source_url"],
-
             )
         )
     return products, rejected
+
 
 def load() -> None:
     with DATA_FILE.open(encoding="utf-8", newline="") as file:
